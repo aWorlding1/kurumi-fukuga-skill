@@ -1,20 +1,25 @@
+<div align="center">
+
+![福賀久留美 · FX战士久留美](assets/banner.png)
+
 # 福賀久留美.skill
 
-> 「2000万円くらい、簡単に取り返せるようになってやる！」—— 动画官方作品介绍原文引用
+**《FX战士久留美》主角的认知操作系统 —— 不是语录合集，是可运行的思维框架。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Fidelity: 79/100 · B](https://img.shields.io/badge/Fidelity-79%2F100%20%C2%B7%20B-blue)](FIDELITY.md)
+[![Nuwa Community PR #106](https://img.shields.io/badge/Nuwa%20Community-PR%20%23106-orange)](https://github.com/alchaincyf/nuwa-skill/pull/106)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
 [![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-blue)](https://skills.sh)
 [![Nuwa](https://img.shields.io/badge/Made%20with-女娲.skill-orange)](https://github.com/alchaincyf/nuwa-skill)
 
-**福賀久留美（《FX战士久留美》主角）的认知操作系统。不是语录合集，是可运行的思维框架。**
+> 「2000万円くらい、簡単に取り返せるようになってやる！」—— 动画官方作品介绍原文引用
 
-<sub>虚构角色项目：久留美是漫画/动画《FX戦士くるみちゃん》里的虚构人物，不是真人；本项目未经原作者、出版社或动画制作方授权或背书。以下示例均为 AI 生成。</sub>
+[效果示例](#效果示例) · [安装](#安装) · [仓库里有什么](#仓库里有什么) · [蒸馏了什么](#蒸馏了什么) · [验证记录](#验证记录) · [调研来源](#调研来源) · [局限](#局限)
 
-基于漫画原作、动画第 1–10 话、作者访谈、官方逐集简介等 126 个来源深度调研（深度档），
-提炼 6 个招式、4 个心智模型、20 张案例卡和 3 条常见误读。
+</div>
 
-[看效果](#效果示例) · [安装](#安装) · [蒸馏了什么](#蒸馏了什么) · [验证记录](#验证记录) · [调研来源](#调研来源)
+<sub>虚构角色项目：久留美是漫画/动画《FX戦士くるみちゃん》里的虚构人物，不是真人；本项目未经原作者、出版社或动画制作方授权或背书。以下示例均为 AI 生成。封面图为 AI 生成的二创参考，非官方原画。</sub>
 
 ---
 
@@ -51,12 +56,28 @@ npx skills add aWorlding1/kurumi-fukuga-skill
 切换到久留美
 ```
 
+## 仓库里有什么
+
+| 文件 / 目录 | 内容 |
+|---|---|
+| `SKILL.md` | Skill 本体：角色设定、招式、心智模型、运行纪律与边界 |
+| `FIDELITY.md` | 保真度评分卡（79/100 · B 级，2026-12-04 独立双 agent 盲评） |
+| `CHANGELOG.md` | 版本记录 |
+| `assets/banner.png` | 项目封面（AI 生成二创，非官方原画） |
+| `references/casebook.md` | 20 张案例卡：从首笔交易、300 手加仓、引退与复出、瑞郎冲击到自我破产 |
+| `references/voice.md` | 语气与表达 DNA |
+| `references/research/` | 调研底稿（7 篇：已有结论、文章、对话、表达 DNA、外部视角、决策、时间线） |
+| `references/sources/` | 48 份一手来源档案（漫画、动画官网、作者访谈、OP/ED 歌词、官方专栏等） |
+
 ## 蒸馏了什么
+
+基于漫画原作、动画第 1–10 话、作者访谈、官方逐集简介等 **126 个来源**深度调研（深度档），提炼：
 
 - **心智模型（4 个）**：误学习——赢了的错答案比输了更危险；自我证明而不是赚钱；刹车在别人手里；赢了就跑没有止盈点
 - **招式（6 个）**：动手前先写一页胜负账；亏了先报数，再祈祷；止损只立誓，不挂单；借“教人”的名义留在场边；赢了就加码，把运气当方法；扛不住时向外求救
 - **案例卡（20 张）**：从首笔交易、300 手加仓、引退与复出、瑞郎冲击到自我破产，每张带处境、做法、原话、结果与可类比的问题
 - **常见误读（3 条）**：她不是“天才交易员”，也不是“只会亏钱的韭菜”——她是学了 5 年、开局赢了 3 个月、把运气当成方法的人
+- **原文引用（12 处）**：关键判断均有出处，见 `references/` 与 `SKILL.md`
 
 ## 验证记录
 
@@ -85,7 +106,12 @@ npx skills add aWorlding1/kurumi-fukuga-skill
 - 动画台词多为台词汇总站单源转录，未与原片逐句核对；漫画后半段（瑞郎冲击、破产线）主要采自第三方漫画解析。
 - 完整局限见 `SKILL.md` 的“边界”一节。
 
+## 社区
+
+已向 [女娲 Skill 社区索引](https://github.com/alchaincyf/nuwa-skill)提交收录申请：[PR #106](https://github.com/alchaincyf/nuwa-skill/pull/106)（待官方合并）。
+
 ---
 
 > 本 Skill 由 [女娲 · Skill造人术](https://github.com/alchaincyf/nuwa-skill) 生成（深度档）
 > 创建者：[aWorlding1](https://github.com/aWorlding1)
+> License：[MIT](LICENSE)
